@@ -1,0 +1,34 @@
+services:
+  - type: web
+    name: pcp-fa-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: MONGO_URI
+        sync: false
+      - key: PUBLIC_API_URL
+        value: https://t4e-testserver.onrender.com/api/public/token
+      - key: PRIVATE_API_URL
+        value: https://t4e-testserver.onrender.com/api/private/data
+      - key: STUDENT_ID
+        value: SHIBI SHRIVATSAV B
+      - key: STUDENT_PASSWORD
+        sync: false
+      - key: UNIQUE_KEY
+        value: sourceId
+      - key: FRONTEND_URL
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: ADMIN_EMAIL
+        value: admin@placement.local
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: STUDENT_EMAIL
+        value: student@placement.local
+      - key: STUDENT_LOGIN_PASSWORD
+        sync: false
